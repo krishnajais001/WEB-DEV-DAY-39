@@ -16,5 +16,11 @@
 // person.fullName=true;
 // console.log(person.fullName);
 
- 
+// let firstDiv = document.getElementById('fdiv');
+// firstDiv.style.fontWeight='bold';
+// firstDiv.style.color='red';
+
+
+// console.log(firstDiv);
+
 

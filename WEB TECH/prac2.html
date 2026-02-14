@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div id="fdiv">
+        <p id="fpara">Paragraph</p>
+        <h1 id="fhead">H1 Heading</h1>
+        <h2 id="shead"> H2 Heading</h2>
+    </div>
+
+    <script >
+        // 1. Element.style='value'; -> it chnges only single inline css at a time
+        // let fpara=document.getElementById('fpara');
+        // fpara.style.color='red';
+        // fpara.style.color = "red";
+        // fpara.style.backgroundColor = "yellow";
+        // fpara.style.fontSize = "20px";
+
+         // 2. Element.style.csstext = 'value'; -> it chnges  multiple inline css at a time
+        let fhead=document.getElementById('fhead');
+        fhead.style.cssText="color:red; background-color:yellow;"
+    
+    let fdiv = document.querySelector('#fdiv');
+    fdiv.style.cssText = "border:2px solid black; padding :1rem"
+   
+    
+    
+    </script>
+</body>
+</html>
